@@ -86,10 +86,13 @@ Branch / Dates:      ${e.veteranBranch||""} | ${e.veteranServiceDates||""}
 ─────────────────────────────────────────────────
 I. INTRODUCTION
 ─────────────────────────────────────────────────
-I, ${e.providerName||"[Provider Name]"}, am a licensed healthcare provider with expertise in
-[specialty area]. I have reviewed the veteran's relevant records and provide this independent
-medical opinion regarding the connection between the veteran's diagnosed condition and
-their military service.
+Provider: ${e.providerName||"[Provider Name]"}
+License type and specialty (to be completed by the provider): ____________________________
+Records review (to be completed by the provider): [ ] I reviewed the records listed in
+Section II.   [ ] I did not review records.   [ ] Other: ____________________________
+
+This letter gives my medical opinion on whether the veteran's diagnosed condition is
+connected to their military service.
 
 ─────────────────────────────────────────────────
 II. RECORDS REVIEWED
