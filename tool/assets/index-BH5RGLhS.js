@@ -86,10 +86,13 @@ Branch / Dates:      ${e.veteranBranch||""} | ${e.veteranServiceDates||""}
 ─────────────────────────────────────────────────
 I. INTRODUCTION
 ─────────────────────────────────────────────────
-I, ${e.providerName||"[Provider Name]"}, am a licensed healthcare provider with expertise in
-[specialty area]. I have reviewed the veteran's relevant records and provide this independent
-medical opinion regarding the connection between the veteran's diagnosed condition and
-their military service.
+Provider: ${e.providerName||"[Provider Name]"}
+License type and specialty (to be completed by the provider): ____________________________
+Records review (to be completed by the provider): [ ] I reviewed the records listed in
+Section II.   [ ] I did not review records.   [ ] Other: ____________________________
+
+This letter gives my medical opinion on whether the veteran's diagnosed condition is
+connected to their military service.
 
 ─────────────────────────────────────────────────
 II. RECORDS REVIEWED
@@ -109,9 +112,13 @@ ${e.inServiceStressor||""}
 ─────────────────────────────────────────────────
 V. MEDICAL NEXUS OPINION
 ─────────────────────────────────────────────────
-It is my medical opinion that the veteran's diagnosis of ${e.diagnosedCondition||"[condition]"} is
-AT LEAST AS LIKELY AS NOT (50% or greater probability) caused by, or the result of, the
-veteran's military service as described above.
+Provider's opinion on whether the veteran's diagnosis of ${e.diagnosedCondition||"[condition]"}
+was caused by, or is the result of, the veteran's military service
+(to be completed by the provider, including the degree of likelihood):
+
+______________________________________________________________________
+
+______________________________________________________________________
 
 Medical Rationale:
 ${e.nexusOpinion||""}
@@ -122,9 +129,8 @@ ${e.medicalLiterature}
 ─────────────────────────────────────────────────
 VI. SUMMARY
 ─────────────────────────────────────────────────
-Based on my review of the medical records, service history, and the clinical evidence
-presented, it is my professional medical opinion that there is a nexus (connection) between
-the veteran's current diagnosis and their period of military service.
+My opinion is the one I completed in Section V,
+for the reasons stated in the medical rationale above.
 
 Provider Signature: ___________________________
 
