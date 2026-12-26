@@ -129,8 +129,8 @@ ${e.medicalLiterature}
 ─────────────────────────────────────────────────
 VI. SUMMARY
 ─────────────────────────────────────────────────
-My opinion is the one I completed in Section V, for the reasons stated in the medical
-rationale above.
+My opinion is the one I completed in Section V,
+for the reasons stated in the medical rationale above.
 
 Provider Signature: ___________________________
 
