@@ -1,13 +1,15 @@
 /**
  * Zero Dark Claims — zdc-cfr-enhance.js
  *
- * Adds "Align with VA rating criteria (38 CFR Part 4)" to the Review & Download
+ * Adds "Align with VA law and rating criteria" to the Review & Download
  * screen of every letter builder. Injected like zdc-letter-prefill.js — no React
  * source changes needed.
  *
  * WHAT IT DOES
  *   Sends the draft to the ZDC backend (/api/enhance-letter), which pulls the
- *   CURRENT 38 CFR Part 4 text from eCFR, finds the matching diagnostic codes, and
+ *   CURRENT official text of Title 38 U.S.C. (GovInfo), 38 CFR Parts 3 and 4
+ *   (eCFR) and the M21-1 Adjudication Procedures Manual (KnowVA) for the letter
+ *   type, finds the matching diagnostic codes, and
  *   restates the veteran's own facts in rating-schedule language. Anything the
  *   criteria ask about that the draft doesn't answer comes back as a question —
  *   the tool never fills it in. The veteran previews the result and chooses
@@ -135,8 +137,8 @@
     btn.addEventListener('click', function () { run(panel, textarea, btn); });
     panel.appendChild(el('div', { style: S.row }, [
       el('div', { style: 'flex:1 1 320px;min-width:0;' }, [
-        el('p', { style: S.title }, ['Align with VA rating criteria (38 CFR Part 4)', el('span', { style: S.badge, text: 'Free' })]),
-        el('p', { style: S.text, text: 'Restates the facts you already gave in the language of the VA rating schedule, using the current official text from eCFR. It never adds facts. Anything the criteria ask about that your draft doesn\u2019t cover comes back as a question for you to answer.' }),
+        el('p', { style: S.title }, ['Align with VA law and rating criteria', el('span', { style: S.badge, text: 'Free' })]),
+        el('p', { style: S.text, text: 'Restates the facts you already gave in the language VA claims processors use, checked against the current official text of Title 38 U.S.C., 38 CFR Part 3, 38 CFR Part 4 (rating schedule), and the VA M21-1 manual. It never adds facts. Anything those sources look for that your draft doesn\u2019t cover comes back as a question for you to answer.' }),
         el('p', { style: S.small, text: 'Your name, VA file number, date of birth, and contact details are removed in your browser before the draft is sent, and nothing is stored.' }),
       ]),
       btn,
@@ -210,10 +212,19 @@
     }
 
     var reg = r.regulation || {};
+    var srcs = (r.authorities || []).filter(function (a) { return a && a.url && /^https:\/\/(www\.)?(govinfo\.gov|ecfr\.gov|knowva\.ebenefits\.va\.gov)\//.test(a.url); });
+    if (srcs.length) {
+      panel.appendChild(el('details', { style: 'margin-top:12px;' }, [
+        el('summary', { style: 'cursor:pointer;font-size:13px;font-weight:600;', text: 'Official sources checked for this letter (' + (srcs.length + 1) + ')' }),
+        list(srcs, function (a) {
+          return [el('a', { href: a.url, target: '_blank', rel: 'noopener', style: 'color:inherit;text-decoration:underline;', text: a.label }), a.asOf ? ' \u2014 ' + a.asOf : ''];
+        }),
+      ]));
+    }
     var link = el('a', { href: reg.url || 'https://www.ecfr.gov/current/title-38/chapter-I/part-4', target: '_blank', rel: 'noopener', style: 'color:inherit;text-decoration:underline;', text: '38 CFR Part 4 on eCFR' });
     panel.appendChild(el('p', { style: S.small }, [
-      'Source: ', link, reg.upToDateAsOf ? ', current as of ' + reg.upToDateAsOf + '. ' : '. ',
-      'This is drafting software, not legal or medical advice, and it does not predict a rating. Review every sentence for accuracy before you sign.',
+      'Rating schedule: ', link, reg.upToDateAsOf ? ', current as of ' + reg.upToDateAsOf + '. ' : '. ',
+      'The M21-1 is VA\u2019s internal manual for claims processors, not law. This is drafting software, not legal or medical advice, and it does not predict a rating. Review every sentence for accuracy before you sign.',
     ]));
   }
 
@@ -227,7 +238,7 @@
     state.original = draft;
     var red = redact(draft);
     btn.disabled = true;
-    btn.textContent = 'Reading 38 CFR Part 4\u2026';
+    btn.textContent = 'Checking Title 38, 38 CFR and M21-1\u2026';
     var slow = setTimeout(function () { btn.textContent = 'Still working \u2014 this can take up to a minute\u2026'; }, 12000);
     track('cfr_align_requested', { letter_type: letterType });
 
