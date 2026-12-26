@@ -438,13 +438,17 @@ Signature: ___________________________     Date: _______________
 Printed Name: ${e.veteranName||""}
 
 ─────────────────────────────────────────────────
-NOTE TO YOU (delete before filing): File this statement with the form for your review type.
-- Supplemental Claim: VA Form 20-0995. Needs new and relevant evidence. Can be filed at any
-  time, but filing within 1 year of the decision notice helps protect your effective date.
-- Higher-Level Review: VA Form 20-0996, within 1 year of the decision notice. The reviewer
-  cannot consider new evidence (38 CFR § 3.2601(f)), so do not add or attach any.
-- Board Appeal: VA Form 10182, generally within 1 year of the decision notice. New evidence
-  is considered only if you choose Evidence Submission or a Hearing (38 CFR § 20.202).
+NOTE TO YOU (delete before filing): File this statement with the form
+for your review type.
+- Supplemental Claim: VA Form 20-0995. Needs new and relevant
+  evidence. Can be filed at any time, but filing within 1 year of the
+  decision notice helps protect your effective date.
+- Higher-Level Review: VA Form 20-0996, within 1 year of the decision
+  notice. The reviewer cannot consider new evidence (38 CFR §
+  3.2601(f)), so do not add or attach any.
+- Board Appeal: VA Form 10182, generally within 1 year of the decision
+  notice. New evidence is considered only if you choose Evidence
+  Submission or a Hearing (38 CFR § 20.202).
 ─────────────────────────────────────────────────
 DISCLAIMER: Zero Dark Claims (www.zerodarkclaims.com) — educational drafting tool only.
 ─────────────────────────────────────────────────`},e3={id:"increased-rating",title:"Increased Rating Statement",subtitle:"Statement in Support",description:"Documents worsening of an already service-connected condition to support a claim for a higher disability rating.",icon:"📈",category:"primary",steps:[zo,{title:"Current Condition & Rating",description:"Your current service-connected condition and its existing rating.",fields:[{id:"currentCondition",label:"Service-Connected Condition Seeking Increase For",placeholder:"e.g., PTSD, Bilateral knee, Lumbar spine",type:"text",required:!0},{id:"currentRating",label:"Current Rating & Effective Date",placeholder:"e.g., 30% — effective April 2019",type:"text",required:!0}]},{title:"Worsening Condition",description:"Describe how your condition has gotten worse since your last rating.",fields:[{id:"howWorse",label:"How Has Your Condition Worsened?",placeholder:"Describe specific ways your condition has deteriorated since your last rating. Include new symptoms, increased frequency or severity, and reduced function.",type:"textarea",required:!0},{id:"whenWorsened",label:"When Did You Notice the Worsening?",placeholder:"e.g., Symptoms significantly increased starting around early 2023.",type:"text",required:!0},{id:"newLimitations",label:"New or Increased Functional Limitations",placeholder:"Describe activities you could do before that you can no longer do, or things that have become much harder.",type:"textarea",required:!0},{id:"increasedTreatment",label:"Treatment Changes / Increased Medical Care",placeholder:"Describe any new treatments, medications, hospitalizations, or increased care needed since your last rating.",type:"textarea"},{id:"ratingCriteria",label:"Why Do You Believe a Higher Rating Is Warranted?",placeholder:"Reference the VA diagnostic criteria if you can. e.g., My PTSD symptoms now meet the criteria for a 70% rating (occupational/social impairment with deficiencies in most areas).",type:"textarea"}]}],generateLetter:e=>`STATEMENT IN SUPPORT OF CLAIM FOR INCREASED RATING
@@ -547,7 +551,7 @@ Printed Name: ${e.veteranName||""}
 
 ─────────────────────────────────────────────────
 DISCLAIMER: Zero Dark Claims (www.zerodarkclaims.com) — educational drafting tool only.
-─────────────────────────────────────────────────`},n3={id:"cue-claim",title:"Clear & Unmistakable Error (CUE)",subtitle:"Request for Revision",description:"A request to revise a prior final VA rating decision based on a clear and unmistakable error (CUE) in the original decision. A successful CUE request can change your effective date retroactively.",icon:"🔍",category:"appeals",steps:[zo,{title:"Prior Decision Details",description:"The specific final VA decision you are alleging contains a CUE.",fields:[{id:"priorDecisionDate",label:"Date of Prior Final VA Decision Containing CUE",placeholder:"e.g., March 12, 2010",type:"text",required:!0},{id:"priorDecisionOutcome",label:"What Was the Prior Decision?",placeholder:"e.g., Service connection for PTSD denied; Lumbar spine rated 10%",type:"text",required:!0},{id:"issueContested",label:"Which Disability / Issue Contains the CUE?",placeholder:"Identify the specific condition or issue in the old decision.",type:"text",required:!0}]},{title:"Nature of the Error",description:"Describe the specific error and why it is a CUE.",fields:[{id:"specificError",label:"What Specific Error Was Made?",placeholder:"Describe in detail the specific error: e.g., VA failed to apply 38 CFR 3.304(f) (PTSD), misread service records showing the event occurred, applied the wrong diagnostic code, failed to consider submitted evidence.",type:"textarea",required:!0,helpText:"CUE requires showing that: (1) a specific regulation or fact was incorrectly applied; (2) the error was undebatable at the time of the decision; and (3) the error materially changed the outcome."},{id:"regulationViolated",label:"Applicable Regulation / Law That Was Misapplied",placeholder:"e.g., 38 CFR 3.304(f), 38 CFR 4.6 (benefit of the doubt), 38 U.S.C. § 5107(b)",type:"text",required:!0},{id:"correctOutcomeCue",label:"What Would the Correct Decision Have Been?",placeholder:"Explain what the decision SHOULD have been had the error not occurred, and what corrected rating/effective date you are seeking.",type:"textarea",required:!0},{id:"evidenceCue",label:"Evidence Supporting the CUE",placeholder:"List the evidence from the record at the time of the original decision that demonstrates the error.",type:"textarea",required:!0}]}],generateLetter:e=>`REQUEST FOR REVISION OF PRIOR DECISION BASED ON CLEAR AND UNMISTAKABLE ERROR (CUE)
+─────────────────────────────────────────────────`},n3={id:"cue-claim",title:"Clear & Unmistakable Error (CUE)",subtitle:"Request for Revision",description:"A request to revise a prior final VA rating decision based on a clear and unmistakable error (CUE) in the original decision. A successful CUE request can change your effective date retroactively.",icon:"🔍",category:"appeals",steps:[zo,{title:"Prior Decision Details",description:"The specific final VA decision you are alleging contains a CUE.",fields:[{id:"priorDecisionDate",label:"Date of Prior Final VA Decision Containing CUE",placeholder:"e.g., March 12, 2010",type:"text",required:!0},{id:"priorDecisionOutcome",label:"What Was the Prior Decision?",placeholder:"e.g., Service connection for PTSD denied; Lumbar spine rated 10%",type:"text",required:!0},{id:"issueContested",label:"Which Disability / Issue Contains the CUE?",placeholder:"Identify the specific condition or issue in the old decision.",type:"text",required:!0}]},{title:"Nature of the Error",description:"Describe the specific error and why it is a CUE.",fields:[{id:"specificError",label:"What Specific Error Was Made?",placeholder:"Describe in detail the specific error: e.g., VA failed to apply 38 CFR 3.304(f) (PTSD), misread service records showing the event occurred, applied the wrong diagnostic code, failed to consider submitted evidence.",type:"textarea",required:!0,helpText:"CUE requires showing that: (1) a specific regulation or fact was incorrectly applied; (2) the error was undebatable at the time of the decision; and (3) the error materially changed the outcome."},{id:"regulationViolated",label:"Applicable Regulation / Law That Was Misapplied",placeholder:"e.g., 38 CFR 3.304(f), 38 CFR 4.6 (benefit of the doubt), 38 U.S.C. § 5107(b)",type:"text",required:!0},{id:"correctOutcomeCue",label:"What Would the Correct Decision Have Been?",placeholder:"Explain what the decision SHOULD have been had the error not occurred, and what corrected rating/effective date you are seeking.",type:"textarea",required:!0},{id:"evidenceCue",label:"Evidence Supporting the CUE",placeholder:"List the evidence from the record at the time of the original decision that demonstrates the error.",type:"textarea",required:!0}]}],generateLetter:e=>`REQUEST FOR REVISION BASED ON CLEAR AND UNMISTAKABLE ERROR (CUE)
 
 ─────────────────────────────────────────────────
 VETERAN INFORMATION
@@ -596,12 +600,14 @@ Signature: ___________________________     Date: _______________
 Printed Name: ${e.veteranName||""}
 
 ─────────────────────────────────────────────────
-IMPORTANT: CUE claims are complex. Strongly recommend consultation with an accredited
-VA attorney or claims agent before filing. CUE requests have strict legal standards.
+IMPORTANT: CUE claims are complex. Strongly recommend consultation
+with an accredited VA attorney or claims agent before filing. CUE
+requests have strict legal standards.
 
-NOTE TO YOU (delete before filing): This letter is for a VA regional office decision
-(38 CFR § 3.105(a)). An error in a Board of Veterans' Appeals decision needs a motion
-filed with the Board instead (38 CFR §§ 20.1400 and 20.1404).
+NOTE TO YOU (delete before filing): This letter is for a VA regional
+office decision (38 CFR § 3.105(a)). An error in a Board of Veterans'
+Appeals decision needs a motion filed with the Board instead (38 CFR
+§§ 20.1400 and 20.1404).
 ─────────────────────────────────────────────────
 DISCLAIMER: Zero Dark Claims (www.zerodarkclaims.com) — educational drafting tool only.
 ─────────────────────────────────────────────────`},r3={id:"caregiver-letter",title:"Caregiver Program Support Letter",subtitle:"PCAFC / General Caregiver",description:"A statement supporting eligibility for the VA Program of Comprehensive Assistance for Family Caregivers (PCAFC) or the Program of General Caregiver Support Services.",icon:"❤️",category:"special",steps:[zo,{title:"Caregiver Information",description:"Information about the person providing care.",fields:[{id:"caregiverName",label:"Caregiver Full Name",placeholder:"e.g., Maria A. Smith",type:"text",required:!0},{id:"caregiverRelationship",label:"Caregiver's Relationship to Veteran",placeholder:"e.g., Spouse, Adult Child, Parent, Sibling",type:"text",required:!0}]},{title:"Care Needs & Assistance",description:"Describe the personal care services the veteran requires.",fields:[{id:"serviceConnectedConditions",label:"Service-Connected Conditions Requiring Care",placeholder:"e.g., TBI, PTSD, Limb loss, spinal cord injury",type:"textarea",required:!0},{id:"activitiesNeedingHelp",label:"Activities of Daily Living (ADLs) Requiring Assistance",placeholder:"Bathing, dressing, grooming, eating, toileting, transferring/mobility, medication management, transportation, cognitive/behavioral support.",type:"textarea",required:!0},{id:"hoursOfCare",label:"Hours of Care Provided Per Day / Week",placeholder:"e.g., Approximately 6 hours per day, 7 days per week",type:"text",required:!0},{id:"safetyRisks",label:"Safety Risks Without Caregiver",placeholder:"Describe what would happen if caregiving assistance were not available. What safety risks does the veteran face?",type:"textarea",required:!0}]}],generateLetter:e=>`STATEMENT IN SUPPORT OF CAREGIVER PROGRAM APPLICATION
@@ -690,10 +696,12 @@ Signature: ___________________________     Date: _______________
 Printed Name: ${e.veteranName||""}
 
 ─────────────────────────────────────────────────
-NOTE TO YOU (delete before filing): If the decision that set your effective date is final,
-VA cannot decide a stand-alone ("freestanding") request for an earlier date. You would need
-to show clear and unmistakable error (CUE) in that decision. If the decision is not final,
-use a timely decision review. Ask a VSO, accredited claims agent, or attorney which applies.
+NOTE TO YOU (delete before filing): If the decision that set your
+effective date is final, VA cannot decide a stand-alone
+("freestanding") request for an earlier date. You would need to show
+clear and unmistakable error (CUE) in that decision. If the decision
+is not final, use a timely decision review. Ask a VSO, accredited
+claims agent, or attorney which applies.
 (M21-1, Part V, Subpart ii, Chapter 4, Section A, topic 8.a)
 ─────────────────────────────────────────────────
 DISCLAIMER: Zero Dark Claims (www.zerodarkclaims.com) — educational drafting tool only.
