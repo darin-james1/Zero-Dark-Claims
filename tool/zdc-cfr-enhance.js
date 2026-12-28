@@ -189,6 +189,17 @@
       ]));
     }
 
+    if (r.changedSections && !r.changedSections.length) {
+      panel.appendChild(el('p', { style: S.text, text: 'No wording was changed. Your letter is still in your own words.' }));
+    }
+    if (r.keptOriginal && r.keptOriginal.length) {
+      panel.appendChild(el('details', { style: 'margin-top:12px;' }, [
+        el('summary', { style: 'cursor:pointer;font-size:13px;font-weight:600;', text: 'Sections kept in your exact words (' + r.keptOriginal.length + ')' }),
+        el('p', { style: S.text + 'margin-bottom:6px;', text: 'The suggested wording for these sections was not used because it could have said more than you did.' }),
+        list(r.keptOriginal, function (k) { return [el('strong', { text: k.section }), ' \u2014 ' + k.reason + '.']; }),
+      ]));
+    }
+
     if (r.informationGaps && r.informationGaps.length) {
       panel.appendChild(el('p', { style: S.h, text: 'Questions your draft doesn\u2019t answer yet' }));
       panel.appendChild(el('p', { style: S.text + 'margin-bottom:6px;', text: 'If any apply to you, go back, add the answer in your own words, and align again. Leave out anything that isn\u2019t true for you.' }));
