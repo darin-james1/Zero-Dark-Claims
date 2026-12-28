@@ -28,6 +28,9 @@
 (function () {
   'use strict';
 
+  // Paused: the panel is not shown. Set to false to bring it back (the backend is paused too).
+  var ALIGN_PAUSED = true;
+
   var API_BASE = window.ZDC_API_BASE || 'https://zdc-backend.onrender.com';
   var TEXTAREA_SEL = 'textarea[data-testid="textarea-generated-letter"]';
   var PANEL_ID = 'zdc-cfr-panel';
@@ -274,6 +277,7 @@
 
   // ── mount on the Review & Download screen ──────────────────────────────
   function mount() {
+    if (ALIGN_PAUSED) return;
     var textarea = document.querySelector(TEXTAREA_SEL);
     var existing = document.getElementById(PANEL_ID);
     if (!textarea) { if (existing) existing.remove(); return; }
